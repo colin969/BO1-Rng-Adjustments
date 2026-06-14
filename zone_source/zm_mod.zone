@@ -1,0 +1,18 @@
+>mode,zm
+>type,common
+
+#include "zm_mod.class"
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////
+rawfile,dummy.cfg
+///////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// To load our code into the main game
+scriptparsetree,scripts/zm/_load.gsc
+scriptparsetree,scripts/zm/_load.csc
+
+scriptparsetree,scripts/zm/_zm_rngmod.gsc
+
+// Logic Patches
+scriptparsetree,scripts/zm/zm_cosmodrome_ffotd.gsc
+scriptparsetree,scripts/zm/zm_temple_ffotd.gsc
